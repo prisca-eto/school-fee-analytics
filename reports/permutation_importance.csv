@@ -1,0 +1,15 @@
+feature,importance,std
+prior_late_count,0.09923,0.00796
+preferred_method,0.00704,0.00203
+prior_late_rate,0.0036,0.00364
+has_sibling,0.00328,0.00167
+state,0.00138,0.00117
+amount_due,0.00065,0.00115
+last_invoice_late,0.00058,0.00055
+prior_invoices_count,0.0,0.00027
+term,0.0,0.0
+fee_change_pct,0.0,0.0
+has_history,0.0,0.0
+school_tier,-0.00028,0.0022
+prior_instalment_count,-0.00047,0.00044
+level_group,-0.00082,0.00086

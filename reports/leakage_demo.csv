@@ -1,0 +1,4 @@
+,roc_auc,pr_auc,precision,recall,f1
+1. No resampling (baseline),0.551,0.186,0.207,0.091,0.126
+"2. WRONG: oversample, then split",0.914,0.893,0.787,0.901,0.84
+"3. CORRECT: split, then oversample train",0.539,0.175,0.176,0.245,0.205

@@ -1,0 +1,27 @@
+{
+  "model": "Logistic Regression (class weights)",
+  "decision_threshold": 0.5353733895143277,
+  "features": [
+    "amount_due",
+    "term",
+    "prior_invoices_count",
+    "prior_late_count",
+    "prior_late_rate",
+    "last_invoice_late",
+    "prior_instalment_count",
+    "fee_change_pct",
+    "has_history",
+    "school_tier",
+    "state",
+    "level_group",
+    "preferred_method",
+    "has_sibling"
+  ],
+  "target": "paid_late",
+  "trained_on_terms": "1-5",
+  "tested_on_term": 6,
+  "sklearn_version": "1.9.1",
+  "data": "SYNTHETIC",
+  "intended_use": "Rank invoices by risk of late payment to prioritise reminders.",
+  "not_for": "Denying services or any automated decision about a student."
+}

@@ -1,0 +1,7 @@
+timing_bucket,invoices,pct_of_invoices,billed_million_ngn
+1. On or before due date,9424,51.5,3522.8
+2. 1-14 days after due (within grace),5931,32.4,2209.5
+3. 15-30 days late,1691,9.2,612.6
+4. 31-60 days late,953,5.2,346.3
+5. 61+ days late,192,1.0,65.0
+6. Not fully paid,120,0.7,46.0

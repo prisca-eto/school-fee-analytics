@@ -1,0 +1,6 @@
+model,cv_pr_auc,cv_roc_auc,test_roc_auc,test_pr_auc,test_precision,test_recall,test_f1,test_brier,test_threshold,test_tn,test_fp,test_fn,test_tp,test_prevalence,test_top20_recall_in_top,test_top20_precision_in_top,test_top20_lift,best_params,test_roc_auc_lo,test_roc_auc_hi,test_pr_auc_lo,test_pr_auc_hi
+Baseline (predict prevalence),,0.5,0.5,0.1773,0.1773,1.0,0.3012,0.1462,0.1583,0,2515,0,542,0.1773,0.2103,0.1866,1.0523,{},0.5,0.5,0.1642,0.1925
+Logistic Regression (class weights),0.2638,0.6108,0.6332,0.3018,0.2448,0.583,0.3448,0.2668,0.5354,1540,975,226,316,0.1773,0.3487,0.3093,1.7447,"{""clf__C"": 0.01}",0.6065,0.6596,0.2684,0.344
+Logistic Regression (oversampled),0.2638,0.6109,0.6315,0.3023,0.2433,0.5886,0.3443,0.2658,0.527,1523,992,223,319,0.1773,0.3506,0.311,1.7539,"{""clf__estimator__C"": 0.01}",0.6044,0.6578,0.2696,0.3446
+Random Forest,0.2523,0.6124,0.6248,0.2939,0.2433,0.607,0.3474,0.2639,0.5485,1492,1023,213,329,0.1773,0.3376,0.2995,1.6893,"{""clf__max_depth"": 6, ""clf__min_samples_leaf"": 60}",0.5996,0.6502,0.2605,0.3346
+Gradient Boosting,0.2553,0.6103,0.6305,0.2944,0.24,0.5978,0.3425,0.2638,0.5494,1489,1026,218,324,0.1773,0.3487,0.3093,1.7447,"{""clf__l2_regularization"": 5.0, ""clf__learning_rate"": 0.02, ""clf__max_leaf_nodes"": 4}",0.603,0.6575,0.2608,0.3344

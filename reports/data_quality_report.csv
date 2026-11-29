@@ -1,0 +1,20 @@
+table,check,rows_affected,action
+schools,inconsistent labels (tier / state),3,"standardised case/spelling (F.C.T, Abuja -> FCT)"
+students,student_id with stray spaces / lower case,65,trimmed and upper-cased
+students,duplicate student rows,16,kept first occurrence
+students,missing has_sibling,142,kept as explicit 'Unknown' category (not guessed)
+students,missing preferred_method,161,kept as explicit 'Unknown' category
+invoices,duplicate invoice rows,183,kept first occurrence
+invoices,unparseable session / term / class_level,0,none found - all label variants mapped
+invoices,unparseable dates,0,none found - all 3 formats parsed
+invoices,due_date earlier than issue_date,55,dates were swapped at source; swapped back
+invoices,"amount_due stored as text with symbols (N, NGN, commas)",12189,converted to numeric
+invoices,negative amount_due,73,sign error (refunds belong in payments); took absolute value
+invoices,missing amount_due,183,"imputed: 183 from the student's other invoice in the same session, 0 from school/level/session median; flagged in amount_imputed"
+invoices,invoice whose student/school does not exist,0,dropped
+payments,duplicate payment rows,203,kept first occurrence
+payments,orphan payments (invoice_id not in invoices),81,removed: cannot be attributed to any invoice
+payments,non-positive or missing amount_paid,0,none found
+payments,impossible payment_date (after extract date or before invoice issued),61,date set to missing and row flagged; the parent invoice's late/on-time label is marked unreliable (never guessed)
+invoices,labels marked unreliable (invalid payment date or coarse imputed amount),61,kept in the database; excluded from model training/testing
+payments,invoices overpaid by more than 1%,0,reported only

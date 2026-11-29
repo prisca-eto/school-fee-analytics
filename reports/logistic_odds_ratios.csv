@@ -1,0 +1,28 @@
+feature,odds_ratio_per_1sd_or_category
+num__prior_late_count,1.278
+cat__preferred_method_Card,0.796
+cat__preferred_method_Cash Deposit,1.165
+num__prior_late_rate,1.134
+cat__has_sibling_Yes,1.111
+cat__preferred_method_POS,1.109
+cat__preferred_method_Unknown,0.917
+cat__school_tier_Premium,0.92
+cat__has_sibling_Unknown,0.921
+cat__school_tier_Standard,1.073
+cat__preferred_method_USSD,1.068
+cat__level_group_Primary,0.953
+num__fee_change_pct,0.955
+cat__state_Ogun,1.045
+num__term,0.958
+cat__has_sibling_No,0.965
+num__amount_due,0.965
+cat__state_FCT,0.971
+cat__state_Lagos,0.973
+cat__level_group_Junior Secondary,1.022
+cat__preferred_method_Bank Transfer,0.979
+num__last_invoice_late,0.981
+num__prior_invoices_count,1.018
+cat__level_group_Senior Secondary,1.014
+num__prior_instalment_count,0.994
+num__has_history,1.004
+cat__state_Rivers,1.0
