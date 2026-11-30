@@ -283,7 +283,6 @@ python -m unittest discover -s tests -v
 - **Model performance:** The selected model has modest predictive performance and requires further validation before any real-world use.
 - **Historical-label limitation:** Unreliable historical labels are still included in the history features, as described in the modelling caveats.
 - **SQL dialects:** The workflow was executed with SQLite. The PostgreSQL schema is included as a reference but has not been validated on a PostgreSQL server.
-- **No completed Power BI dashboard:** The submitted project deliverable is the Excel dashboard; a Power BI implementation is not included.
 - **Responsible use:** The model must not be used to deny a student admission, education, access to services or other opportunities.
 
 ## AI assistance
