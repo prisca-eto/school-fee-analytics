@@ -239,8 +239,6 @@ git clone https://github.com/prisca-eto/school-fee-analytics.git
 cd school-fee-analytics
 ```
 
-Replace `prisca-eto` with your GitHub username.
-
 ### 2. Create and activate a virtual environment
 
 ```bash
