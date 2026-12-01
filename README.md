@@ -287,7 +287,7 @@ python -m unittest discover -s tests -v
 
 ## AI assistance
 
-Claude was used as a supporting AI assistant during development for technical guidance, troubleshooting and refinement. The project implementation, analytical approach and outputs were reviewed by the developer.
+Claude was used for technical guidance and troubleshooting. The project implementation, analysis and outputs were reviewed by the developer.
 
 ## Future improvements
 
